@@ -3,7 +3,7 @@
 **Jennifer Valentina Chicaiza Obando · María Camila Guerrero Martínez · Andrés Rodrigo Meneses Ortega**
 Seminario de Investigación Regional II · Universidad de Nariño
 
-[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/camiliguerrero10-boop/OBSERVATORIO_TD_PL/blob/main/notebooks/ECV_entrega_final_todo_en_uno.ipynb)
+[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/camiliguerrero10-boop/OBSERVATORIO_TD_PL./blob/main/notebooks/ECV_entrega_final_todo_en_uno.ipynb)
 
 Repositorio de replicación del artículo y de sus productos tecnológicos:
 
@@ -61,4 +61,4 @@ En Colab no hay que instalar nada manualmente. Para ejecutarlo localmente: Pytho
 
 ## Cita sugerida
 
-Chicaiza Obando, J. V., Guerrero Martínez, M. C. y Meneses Ortega, A. R. (2026). *Uso de tecnologías digitales y participación laboral femenina en Colombia, 2019–2024* [Código y datos de replicación]. Universidad de Nariño. [https://github.com/camiliguerrero10-boop/OBSERVATORIO_TD_PL](https://github.com/camiliguerrero10-boop/OBSERVATORIO_TD_PL..git) 
+Chicaiza Obando, J. V., Guerrero Martínez, M. C. y Meneses Ortega, A. R. (2026). *Uso de tecnologías digitales y participación laboral femenina en Colombia, 2019–2024* [Código y datos de replicación]. Universidad de Nariño. https://github.com/camiliguerrero10-boop/OBSERVATORIO_TD_PL.
