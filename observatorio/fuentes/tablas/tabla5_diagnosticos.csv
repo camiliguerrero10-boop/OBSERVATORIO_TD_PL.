@@ -1,0 +1,13 @@
+﻿,Valor
+AUC Modelo 1,0.787
+AUC Modelo 2,0.787
+Umbral de clasificación (tasa observada),0.494
+Sensibilidad (Modelo 2),0.7516
+Especificidad (Modelo 2),0.672
+Puntaje de Brier (Modelo 2),0.1886
+Hosmer-Lemeshow χ² (8 gl),2659.018
+Hosmer-Lemeshow valor p,0.0
+Linktest: coef. xb²,0.0841
+Linktest: valor p xb²,0.0
+VIF máximo (regresores principales),2.4857
+Categorías de EF con separación perfecta,0.0

@@ -1,0 +1,13 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+pyreadstat
+requests
+gdown
+lxml
+pypdf
+Pillow
+# Opcional: RAG vectorial (rag_vectorial.py)
+sentence-transformers

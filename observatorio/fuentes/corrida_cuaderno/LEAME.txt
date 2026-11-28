@@ -1,0 +1,1 @@
+Copie aquí los archivos de resultados/ del cuaderno de replicación y ejecute python app.py.

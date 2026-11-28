@@ -1,0 +1,10 @@
+﻿Especificación,AME (p.p.),EE (p.p.),IC 95% inf.,IC 95% sup.,Valor p,N
+(1) Logit ponderado: principal,7.4112,0.7457,5.9497,8.8728,0.0,541759
+(2) Probit ponderado,7.3714,0.7593,5.8831,8.8597,0.0,541759
+(3) Probabilidad lineal (MPL),7.7187,0.8413,6.0698,9.3676,0.0,541759
+(4) Logit sin factor de expansión,9.2328,0.5891,8.0782,10.3875,0.0,541759
+"(5) Logit, mujeres de 25 a 54 años",9.1599,0.6402,7.905,10.4147,0.0,309140
+(6) Logit sin 2020-2021,7.0276,0.708,5.64,8.4152,0.0,358237
+(7) Logit + tendencias por departamento,7.4701,0.7372,6.0253,8.915,0.0,541759
+(8) Función de control: logit 2SRI,-6.7895,14.3821,-34.9785,21.3994,0.6369,541759
+(9) Función de control: MC2E (MPL),-5.1356,15.9477,-36.3931,26.122,0.7474,541759

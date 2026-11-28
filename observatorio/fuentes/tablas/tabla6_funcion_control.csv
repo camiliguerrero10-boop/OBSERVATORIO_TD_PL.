@@ -1,0 +1,11 @@
+﻿,Valor
+Primera etapa: coef. del instrumento (por p.p.),0.0084
+Primera etapa: EE agrupado,0.0002
+"Primera etapa: estadístico F (robusto, 1 instrumento)",1739.9709
+Segunda etapa logit: coef. de v̂,0.7599
+Segunda etapa logit: valor p de v̂ (prueba de exogeneidad),0.3542
+"AME TD, logit sin corregir (p.p.)",7.4112
+"AME TD, función de control logit (p.p.)",-6.7895
+"EE AME función de control (p.p., condicional a la 1.ª etapa)",14.3821
+"Efecto TD, MC2E vía función de control MPL (p.p.)",-5.1356
+N,541759.0

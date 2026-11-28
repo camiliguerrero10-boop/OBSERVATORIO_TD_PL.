@@ -1,0 +1,9 @@
+﻿Efecto,AME (p.p.),EE (p.p.),IC 95% inf.,IC 95% sup.,Valor p,N
+H1. TD (Modelo 1),7.4112,0.7457,5.9497,8.8728,0.0,541759.0
+"TD (Modelo 2, promedio)",7.3961,0.7443,5.9373,8.8548,0.0,541759.0
+TD | sin cargas de cuidado,7.5211,0.8092,5.935,9.1072,0.0,541759.0
+TD | con cargas de cuidado,6.961,0.7613,5.4689,8.4531,0.0,541759.0
+H2. Diferencia: con - sin cargas,-0.5601,0.6255,-1.786,0.6658,0.3705,
+TD | fuera de pandemia,7.1852,0.7346,5.7453,8.6251,0.0,358237.0
+TD | pandemia (2020-2021),7.8256,0.8955,6.0704,9.5808,0.0,183522.0
+H3. Diferencia: pandemia - resto,0.6404,0.5715,-0.4798,1.7606,0.2625,
