@@ -61,4 +61,4 @@ En Colab no hay que instalar nada manualmente. Para ejecutarlo localmente: Pytho
 
 ## Cita sugerida
 
-Chicaiza Obando, J. V., Guerrero Martínez, M. C. y Meneses Ortega, A. R. (2026). *Uso de tecnologías digitales y participación laboral femenina en Colombia, 2019–2024* [Código y datos de replicación]. Universidad de Nariño. https://github.com/camiliguerrero10-boop/OBSERVATORIO_TD_PL
+Chicaiza Obando, J. V., Guerrero Martínez, M. C. y Meneses Ortega, A. R. (2026). *Uso de tecnologías digitales y participación laboral femenina en Colombia, 2019–2024* [Código y datos de replicación]. Universidad de Nariño. [https://github.com/camiliguerrero10-boop/OBSERVATORIO_TD_PL](https://github.com/camiliguerrero10-boop/OBSERVATORIO_TD_PL..git) 
